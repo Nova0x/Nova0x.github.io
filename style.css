@@ -191,14 +191,69 @@ footer i {
 @media(max-width:780px){
     .grid-2{
         grid-template-columns: 1fr;
+        padding: 0 15px;
+        max-width: 100%;
     }
+    
+    .theme-toggle {
+        width: 45px;
+        height: 45px;
+        top: 15px;
+        right: 15px;
+        font-size: 1rem;
+    }
+    
     .section-1{
-        padding:0;
-        padding-top: 5rem;
+        padding: 3rem 10px 2rem 10px;
+        width: 100%;
     }
+    
+    .profile-image {
+        width: 180px;
+        height: 180px;
+        margin-bottom: 15px;
+    }
+    
+    .section-1 h2{
+        font-size: 1.5rem;
+        margin-bottom: 8px;
+    }
+    
+    .section-1 p{
+        font-size: 1rem;
+    }
+    
+    .section-1 a{
+        font-size: 1.3rem;
+        padding: 8px;
+    }
+    
     .section-2{
-        padding: 0;
-        padding-left: 1.5rem;
-        padding-top: 2rem;
+        padding: 2rem 10px 3rem 10px;
+        width: 100%;
+    }
+    
+    .section-2 h2{
+        font-size: 1.5rem;
+        margin-bottom: 8px;
+    }
+    
+    .section-2 p{
+        font-size: 1rem;
+        padding-bottom: 15px;
+    }
+    
+    .section-2 a{
+        font-size: 1.1rem;
+    }
+    
+    .section-2 a:hover{
+        font-size: 1.15rem;
+    }
+    
+    footer {
+        margin-top: 30px;
+        padding: 15px;
+        font-size: 0.85rem;
     }
 }
